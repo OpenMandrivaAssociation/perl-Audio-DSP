@@ -3,12 +3,11 @@
 
 Name:       perl-%{upstream_name}
 Version:	0.02
-Release:	1
-
+Release:	2
 Summary:	Perl interface to OSS digital audio device
 License:	GPL+ or Artistic
 Group:		Development/Perl
-Url:		https://search.cpan.org/dist/%{upstream_name}/
+Url:		https://metacpan.org/dist/Audio-DSP
 Source0:	https://cpan.metacpan.org/authors/id/S/SE/SETHJ/Audio-DSP-0.02.tar.gz
 Patch0:		Audio-DSP-0.02-VOCP.patch
 
